@@ -1,4 +1,8 @@
 export default function Tile(props) {
-  const { handleClick } = props;
-  return <div className="border h-20" onClick={handleClick}></div>;
+  const { handleClick, tile } = props;
+  return (
+    <button className="border h-20" onClick={handleClick} disabled={tile}>
+      {tile}
+    </button>
+  );
 }
