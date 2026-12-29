@@ -1,15 +1,11 @@
-import { useState } from "react";
-
 import "./App.css";
 
-import Tile from "./components/Tile";
+import Board from "./components/Board";
 
 function App() {
   return (
     <>
-      <section id="center">
-        <Tile />
-      </section>
+      <Board />
     </>
   );
 }

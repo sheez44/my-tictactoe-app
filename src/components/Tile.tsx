@@ -1,3 +1,4 @@
-export default function Tile() {
-  return <p className="">I'm a tile</p>;
+export default function Tile(props) {
+  const { handleClick } = props;
+  return <div className="border h-20" onClick={handleClick}></div>;
 }
