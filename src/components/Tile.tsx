@@ -1,3 +1,3 @@
 export default function Tile() {
-  return <p>I'm a tile</p>;
+  return <p className="">I'm a tile</p>;
 }
